@@ -1,0 +1,1120 @@
+{
+  "rom_sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
+  "code_candidates": [
+    {
+      "region": "arm9",
+      "offset": "0xb85e0",
+      "source": "本体の電源をOFFにしてください",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8600",
+      "source": "通信エラーが発生しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8cf8",
+      "source": "バックアップの読み込みに失敗しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8d1d",
+      "source": "バックアップの書き込みに失敗しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8d44",
+      "source": "バックアップメモリを初期化しました\n進めるには<ia>を押して下さい",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8d84",
+      "source": "システムデータが壊れているので<br>初期化しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8db5",
+      "source": "セーブデータ%dが壊れています",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8dd2",
+      "source": "セーブデータ%dを消去しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb8def",
+      "source": "電源を切ってカードを差し込み直してください",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb9b46",
+      "source": "はい",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xb9b4b",
+      "source": "いいえ",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbcf2b",
+      "source": "<d2,7>インフォメーション",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbcf44",
+      "source": "ボス戦へ突入しますか?",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbcf5c",
+      "source": "スキップしますか?",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbd152",
+      "source": "ボス戦へ突入しますか?",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbd97c",
+      "source": "サポート外のタイプです - meBtlPlate::Start\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbd9a8",
+      "source": "リキャストは１０分以上は非サポートですエラー[%d分%d秒] - meBtlPlate::Recasteff",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbda4b",
+      "source": "アイコンタイプが範囲外です[0< %d <%d] - meCfWnd::Start\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdb6c",
+      "source": "タイプ設定が異常です[%d] - meDrpSetTakeitm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdb98",
+      "source": "meDrpSetTakeitm()でアイテムリストを設定してください - meDrp::Start\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdc72",
+      "source": "データベースが取れませんでしたエラー - meDtlwnd::creIcoS\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdcf7",
+      "source": "P文字列が長すぎますエラー - meEGauge::Exe_ExpStt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbddf1",
+      "source": "ヒープサイズが少ないですエラー[%d/%d] - oVRAM_CALLBACK(meMapCallback)\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdfa0",
+      "source": "モードの設定が異常です[%d] - meMenuDInit\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbdfd0",
+      "source": "選択アイテムが多すぎますエラー[%d] - meSelOpenInv",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe00c",
+      "source": "文字列が長すぎますエラー[%d] - meSelGetInvitems\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe124",
+      "source": "引数の数が異常です - me@Sel\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe144",
+      "source": "文字列が長すぎますエラー[%d] - oExtTelopOpen\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe24d",
+      "source": "サポートしてないタイプです - oBrkwnd::Start\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe2ac",
+      "source": "サポートされていない特殊文字ですエラー[%x] - oBstr::getTxt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe2e8",
+      "source": "特殊文字が長すぎますエラー[%s] - oBstr::getTxt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe318",
+      "source": "範囲外の値を入力されました - oBstr::setSp\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe354",
+      "source": "不正な値が渡されましたエラー - oCvrFade::setScreen\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe3ac",
+      "source": "不正なタイプが入力されました[%d] - oDb::getTypsz\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe42c",
+      "source": "最大所持数は99 ですエラー1 - oExtSetItmstk\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe458",
+      "source": "最大所持数は1 ですエラー2 - oExtSetItmstk\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe483",
+      "source": "アイテムのデータベースが取れませんエラー[%x] - oExtGetBuyitmprice\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe4c6",
+      "source": "アイテムDBが取得できませんでしたエラー[%d] - oExtGetEqurank\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe503",
+      "source": "データベースが取れませんでしたエラー[%d] - oExtGetShopitm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe53e",
+      "source": "取り扱い可能なアイテム数を超えました 俺よんでくださいエラー[%d] - oExtGetShopitm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe590",
+      "source": "データベースにきちんとした値が記入されてませんエラー[%d] - oExtGetShopitm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe5db",
+      "source": "データベースの取得に失敗しました[%x] - oExtGetItmcls\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe612",
+      "source": "モデルの存在しないアイテムDBが渡されました[%d] - \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe645",
+      "source": "ジェムアイテムでないアイテムが渡されました[%d] - oExtGetJammaxlv\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe687",
+      "source": "DBの取得に失敗しましたエラー - oExtGetJammaxlv\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe6b7",
+      "source": "不正な値が入りました[%d] - oExtCkWoman\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe6df",
+      "source": "文字列が長すぎますエラー[%d] - oExtTelopOpen\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe715",
+      "source": "リソースが足りませんハングさせました[%s] - oMem::exe_Hung\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe75d",
+      "source": "バッファが足りませんエラー - oMemGetTruepath\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe78b",
+      "source": "バッファつくりすぎエラー[%s] - oMem::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe7b8",
+      "source": "ブロックヒープにもかかわらず空きがたりませんエラー [%s] - oMem::Heap\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe807",
+      "source": "名前を取得できませんエラー - oMem::getFreeName\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe837",
+      "source": "バッファがたりませんエラー[%s] - oMem::creInf\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe86b",
+      "source": "ブロックリードにもかかわらず空きがたりませんエラー [%s] - oMem::Load\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe8b1",
+      "source": "バッファが見つかりませんでした - oMem::suchFreebuf\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe8e5",
+      "source": "開放に失敗しました - oMem::Free \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe908",
+      "source": "固定メモリ",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe913",
+      "source": "自由メモリ",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe91e",
+      "source": "固定ポリゴン",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe92b",
+      "source": "メインOBP",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe935",
+      "source": "サブOBP",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe93d",
+      "source": "メインBG",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe946",
+      "source": "サブBG",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe94d",
+      "source": "Ｖウィンドウ",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe95a",
+      "source": "使用する領域がMENU_SIZE_OMIYAを超えました\n\t %d.%dKB < %d.%dKB - oMemInitialize\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe9bd",
+      "source": "大容量メモリ（ミニマップ、武器）",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbe9de",
+      "source": "使用する領域がMENU_SIZE_COMMON+MENU_SIZE_OMIYAを超えました\n\t %d.%dKB < %d.%dKB - oMemInit\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeaaf",
+      "source": "スクロールバー",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeae8",
+      "source": "文字列が長すぎますエラー[%d %s] - oString::chgStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeb40",
+      "source": "文字列が長すぎますエラー [%d] - oSWndTxt::creStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeb8c",
+      "source": "リソースが足りませんハングさせます[%s] - oVram::exe_Hung\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbebd8",
+      "source": "不明のデータファイルです。[%p] - oVramGetMultitexsz \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbec16",
+      "source": "バッファつくりすぎエラー[%s] - oVram::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbec44",
+      "source": "ブロックヒープにもかかわらず失敗しましたエラー %s - oVram::Heap\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbec8e",
+      "source": "名前を取得できませんエラー - oVram::getFreeName\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbecbf",
+      "source": "バッファがたりませんエラー[%s] - oVram::creInf\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbecef",
+      "source": "ファイル読込に失敗しましたエラー[%s] - oVram::creInf\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbed2a",
+      "source": "ブロックリードにもかかわらず失敗しましたエラー %s - oVram::Load\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbed73",
+      "source": "バッファが見つかりませんでした - oVram::suchFreebuf\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbedc4",
+      "source": "バッファの作りすぎエラー - oVwnd::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbedee",
+      "source": "空きバッファが足りませんエラー - oVwnd::Load\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbee8e",
+      "source": "CntWndは%dまでしかサポートしてません - meCntWnd::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeecc",
+      "source": "値が範囲外です - meDtlchgico::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbeef4",
+      "source": "不明なタイプのアイテムを転送しようとしました[%0x] - meItmTranItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbef36",
+      "source": "違うアイテム同士を足そうとしました - meItmTranItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbef88",
+      "source": "サポートされていない比較タイプです - meItmsortGetCkfunc\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbefc1",
+      "source": "データベースが取得できませんでしたエラー[%d] - meItmsortGetTypprio\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf005",
+      "source": "データベースが取得できませんでしたエラー1[%d] - meItmsortCkGemclnchg\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf04b",
+      "source": "データベースが取得できませんでしたエラー2[%d] - meItmsortCkGemclnchg\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf2ac",
+      "source": "アイテムのタイプ番号が異常です[%d] - meItmmicoGetItmpath\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf2e6",
+      "source": "データベースの取得に失敗しました[%d] - meItmmicoGetItmpath\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf549",
+      "source": "ファイルがありませんエラー[%s] - oDataCredb\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf576",
+      "source": "[%s]が大きすぎます - oDataCredb\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf597",
+      "source": "範囲外のタイトルモデルＤＢを参照しました[%d] - oDataGetTitangY\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf5d7",
+      "source": "範囲外の座標が入力されました - oDataGetTitposscale\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf60b",
+      "source": "範囲外のタイトルモデルＤＢを参照しました[%d] - oDataGetPtyangY\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf650",
+      "source": "サブタイトル名が見つかりませんエラー1 Story,Sina[%d,%d] - oDataGetSubtitle\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf69c",
+      "source": "サブタイトル名が見つかりませんエラー2 Story,Sina[%d,%d] - oDataGetSubtitle\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf6e9",
+      "source": "範囲外の状態異常文字列ＤＢを参照しました[%d] - oDataGetSttstr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf830",
+      "source": "範囲外の効果音番号がしていされました[%d] - oSndPlayCom\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf8b8",
+      "source": "ポケットの中身が消費アイテム以外ですエラー [%d]=0x%x - meBtlItmS::execute\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbf9e4",
+      "source": "バッファが足りませんエラー[%d<%d] - meItmidxWnd::Ren_Data\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfa1f",
+      "source": "バッファが足りませんエラー[%d<=%d] - meItmidxWnd::Ren_Item\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfa8e",
+      "source": "アイテムタイプが想定外です - meItmidxWnd::getCate\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfac2",
+      "source": "バッファが足りませんエラー[%d<=%d] - meItmidxWnd::creTxt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfafc",
+      "source": "データベースが取れませんでした[%d] - meItmidxWnd::creTxt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfb71",
+      "source": "アイテムDBが取得できませんでしたエラー[%d] - oExtGetItmcolNormal\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfbb3",
+      "source": "アイテムDBが取得できませんでしたエラー[%d] - meItmidxCkStrongitm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfe21",
+      "source": "エラー",
+      "status": "translated_verified"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfe28",
+      "source": "サポート外の値が入りました[%d] - TMenuGetResStrAdr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "arm9",
+      "offset": "0xbfed4",
+      "source": "文字列が長すぎますエラー[%d<%d] - meSpswnd::Ren_Str\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1164c",
+      "source": "メモリが足りませんエラー[%d<%d] - logoScr::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x116a7",
+      "source": "クラスDBの取得に失敗しました - tWpnSWnd::getWpntyp\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x116db",
+      "source": "アイテムDBが取得できませんでしたエラー[%d] - tWpnSWnd::getWpntyp\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11728",
+      "source": "不正なキャラ番号が指定されました[%s] - tChrSWnd::setSelchr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x117bc",
+      "source": "文字列バッファがたりませんエラー[%d<%d] - tStatWnd::drwVal\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x117f8",
+      "source": "ユニットDBが取れませんエラー - tStatWnd::setPara\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1182a",
+      "source": "ユニットDBが取れませんエラー - tStatWnd::setPara\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x118f6",
+      "source": "タイプに不正な値がはいってます - tBtnstr::Start\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1192c",
+      "source": "文字列が長すぎますエラー - tBtnstr::render\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11acf",
+      "source": "難易度が不正です - tLvMenu::create",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11c26",
+      "source": "バッファが多すぎますエラー - tFileSWnd::creItmstr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11c5c",
+      "source": "セーブファイル番号が不正です - tFileGetSavefile\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11e3c",
+      "source": "メモリが足りませんエラー[%d＜%d] - tMainMenu::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11e72",
+      "source": "メモリが足りませんエラー[%d] - tMainMenu::initFileS\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11ea7",
+      "source": "VRAMの範囲をこえましたエラー1[%d] - tMainMenu::initFileS \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11ee2",
+      "source": "VRAMの範囲をこえましたエラー2[%d] - tMainMenu::initFileS \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x11f1d",
+      "source": "ファイルが存在しませんエラー[%s] - tMainMenu::loadFile\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1210c",
+      "source": "バッファが足りませんエラー - tFileMenu::openMsg\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12190",
+      "source": "文字列バッファオーバーエラー[%d] - tFileMWnd::drwData\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x121e4",
+      "source": "領域が足りませんエラー[%d<%d] - tChrMdl::Exe_Atk\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12218",
+      "source": "データベースの取得に失敗[%d] - tChrMdl::create",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12247",
+      "source": "データベースの取得に失敗[%d] - tChrMdl::create",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12276",
+      "source": "領域が足りませんエラー[%d<%d] - tChrMdl::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x122a7",
+      "source": "データベースの取得に失敗[%d] - tChrMdl::getWpnpath",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x122da",
+      "source": "アイテムDBの取得に失敗しました - tChrMdl::getMotpath\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12310",
+      "source": "モデルの読込に失敗しました[%s] - loadFile\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1233b",
+      "source": "攻撃モーションがみつかりません - tChrMdl::chgAtkmot\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x123ed",
+      "source": "アイテムDBの取得に失敗[%d] - tMakeMenu::openInfo\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1241f",
+      "source": "アイテムDBの取得に失敗[%d] - tMakeMenu::Exe_WpnChg\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x12485",
+      "source": "文字列バッファが足りませんエラー[%d<%d] - tParaSWnd::updatItms\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x124cc",
+      "source": "読込アドレスが異常です。 - tSnd::playBgm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x124f6",
+      "source": "サウンドファイルが大きすぎますエラー[%d] - tSnd::playBgm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay0",
+      "offset": "0x1255d",
+      "source": "文字列が長すぎますエラー[%d] - tActlis::create\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay3",
+      "offset": "0x99ee",
+      "source": "堤モも",
+      "status": "instruction_bytes_false_positive"
+    },
+    {
+      "region": "overlay3",
+      "offset": "0x15638",
+      "source": "セーブ中です",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay3",
+      "offset": "0x15664",
+      "source": "セーブに失敗しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay3",
+      "offset": "0x1593b",
+      "source": "セーブが完了しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay3",
+      "offset": "0x15950",
+      "source": "セーブに失敗しました",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb104",
+      "source": "アイテムDBがありませんがエラ－ - meShp::creMdl\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb134",
+      "source": "アイテムDBが取得できませんでしたエラー %d- meShp::buyItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb16e",
+      "source": "アイテムの転送がこぼれました コ数チェックがあまいかな　俺呼んでエラー - meShp::buyItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb1c5",
+      "source": "文字列が長すぎますエラー[%d] - meShp::buyItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb1f3",
+      "source": "アイテムDBが取得できませんでしたえらー %d- meShp::saleItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb22e",
+      "source": "文字列が長すぎますエラー[%d] - meShp::saleItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb25d",
+      "source": "NULLのアイテムが渡されましたエラー[%d] - meShp::setWarn\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb296",
+      "source": "アイテムDBが取得できませんでしたエラー[%d] - meShp::setWarn \n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb2d4",
+      "source": "値が範囲外です - meShpLdtlchgico::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb300",
+      "source": "値が範囲外です[%d] - meShpRdtlchgico::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb330",
+      "source": "想定外の値が代入されました[%d] - meShpTitstr::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb4e0",
+      "source": "アイテムDBが取得できませんでしたエラー %d- meStk::tranItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb51b",
+      "source": "転送に失敗しました プログラミングにエラーがあります - meStk::tranItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb561",
+      "source": "文字列が長すぎますエラー[%d] - meStk::tranItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb590",
+      "source": "アイテムDBが取得できませんでしたえらー %d- meStk::saleItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb5cb",
+      "source": "文字列が長すぎますエラー[%d] - meStk::saleItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb5fc",
+      "source": "想定外の値が代入されました[%d,%d] - meStkTitstr::setStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb730",
+      "source": "ジェムDBが取得できませんエラー[%d] - meMake::ckGem\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb765",
+      "source": "ジェムDBが取得できませんでしたエラー[%d] - meMake::setCurItm\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb7d4",
+      "source": "アルクテーブルの抽選に失敗しました - meMakeitmSelAlktbl\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb80d",
+      "source": "ジェムの抽選に失敗しました - memakeitmSelGem\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb83b",
+      "source": "ストック数 0 のジェムがあるよエラー - meMakeitmEquipGem\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb874",
+      "source": "ジェムクリーンでないジェムが与えられました[%d] - meMakeitmRemoveGem\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb8e0",
+      "source": "文字列バッファが足りませんエラー[%d] - meMakeWarnwnd::setLvstr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb920",
+      "source": "文字列バッファが足りませんエラー[%d] - meMakeWarnwnd::setMaxstr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb964",
+      "source": "異常な文字番号が渡されました[%d, %d] - meMakeInfo::setTxt\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb9a0",
+      "source": "サポート外です",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb9af",
+      "source": "サポート外です",
+      "status": "translated_verified"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xb9c7",
+      "source": "文字列が長すぎますエラー[%d] - meMakeMwnd::setSuccess",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xba1c",
+      "source": "データベースがとれませんでした[%d] - meItmbox::creStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xba5a",
+      "source": "ジェムＤＢが取得できませんでしたエラー - meItmbox::creStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xbac1",
+      "source": "アイテムDBが取得できませんでしたエラー - meBuyWnd::creStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay4",
+      "offset": "0xbb19",
+      "source": "文字列が長すぎますエラー[%d] - meBuyWnd::creStr\n",
+      "status": "developer_diagnostic_preserved"
+    },
+    {
+      "region": "overlay5",
+      "offset": "0xcc73",
+      "source": "セーブ中です",
+      "status": "translated_verified"
+    }
+  ],
+  "unreviewed": [],
+  "translated_manuscript_japanese_remaining": 0,
+  "scope": "ARM9 문자열 영역과 오버레이 8개 및 전체 번역 원고",
+  "newly_fixed": [
+    {
+      "region": "arm9",
+      "offset": "b85e0",
+      "ja": "本体の電源をOFFにしてください",
+      "ko": "본체의 전원을 꺼 주세요"
+    },
+    {
+      "region": "arm9",
+      "offset": "be9aa",
+      "ja": "ＰＣ破壊用ＶＲＡＭ",
+      "ko": "PC파괴용VRAM"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "status": "translation_complete",
+  "version": "1.0.2",
+  "sha256": "f9228896c5ce9fbf3cc4117b96b2c1861436e4155aedd1fc83c4b6afde4010ff",
+  "rom": "Soma Bringer (Korean).nds",
+  "emulator": "py-desmume / DeSmuME 0.9.12",
+  "background": true,
+  "native_window_created": false,
+  "input_method": "internal keypad/touch API",
+  "cold_boot": true,
+  "confirmed": [
+    "최종 빌드를 새 코어로 부팅하고 캐릭터 생성 진입",
+    "선택 가능한 캐릭터 7명의 소개와 잠금 항목을 실제 표시",
+    "클래스 6종의 특징·특기 무기 설명을 위·아래 창에서 실제 표시",
+    "초기 무기 9계통 설명을 실제 표시: 한손·양손·쌍수·창·격투·양손 곤봉·활·총·지팡이",
+    "완력·마력·체력·기교의 설명 4종을 실제 표시",
+    "설명 텍스트의 가로 넘침과 마지막 줄 잘림이 없음을 화면에서 확인"
+  ],
+  "not_tested": [
+    "이데아 해금 후 소개와 클리어 특전 알림의 실제 표시",
+    "최종 빌드 전체 플레이",
+    "멀티플레이 통신",
+    "실기"
+  ],
+  "screenshots": [
+    {
+      "file": "work/runtime/fit_character_0.png",
+      "sha256": "c832323606c8325e20982c698fd99ec6f9867df063f46d8ee9f9164ab78cf126"
+    },
+    {
+      "file": "work/runtime/fit_character_1.png",
+      "sha256": "0e051153387992d83d35ed6903b8a674395970fc47e326b8e83104f4afd214c9"
+    },
+    {
+      "file": "work/runtime/fit_character_2.png",
+      "sha256": "5bf8184738f894bbbe72d495bbcef46bb86f829a0a00f448b6a1070197581cf1"
+    },
+    {
+      "file": "work/runtime/fit_character_3.png",
+      "sha256": "553460cdf5aafa76ace879ce83b088105999ee5ca1c30a244c33076909e53953"
+    },
+    {
+      "file": "work/runtime/fit_character_4.png",
+      "sha256": "dc866927cf88b1ad1c4cf5fd39c27a19f39e94a49350a5e8073585d2af03c6bd"
+    },
+    {
+      "file": "work/runtime/fit_character_5.png",
+      "sha256": "44df3e44f3cb73c54fd1b0cc80502be82704cbd030fd2ded7bf8bff8f9bc0fdc"
+    },
+    {
+      "file": "work/runtime/fit_character_6.png",
+      "sha256": "b0cab096e10f8655a38388d992347b88bb4949757d13120406678b1ef8320b8f"
+    },
+    {
+      "file": "work/runtime/fit_character_7.png",
+      "sha256": "14584a36c856292a58dcbc3413fbc782177cf71b2e7289422f7b3fb776c25fd1"
+    },
+    {
+      "file": "work/runtime/fit_character_8.png",
+      "sha256": "70503e00c0db433369eb0aa32c661c2c45a201fd0fc2038f74fe0f64e1a6749d"
+    },
+    {
+      "file": "work/runtime/fit_class_0.png",
+      "sha256": "44cdb34fb8ec61877c60875d173d4f6c3dd952d807c7ab9d79f6e76c3759ab9f"
+    },
+    {
+      "file": "work/runtime/fit_class_1.png",
+      "sha256": "559300cdb6ce23d4ae7bb89829d772c84499c5042b01f1e4257e4d6fb220fcb9"
+    },
+    {
+      "file": "work/runtime/fit_class_2.png",
+      "sha256": "50c0866c49e4ee8d6a1f7248161cbd33b6233bdd085d546f82adb88e333b997c"
+    },
+    {
+      "file": "work/runtime/fit_class_3.png",
+      "sha256": "098ac26ce79a9ff4ee36b1093c03f59dac36c0f4a674361c3f51376b3b8b2a0b"
+    },
+    {
+      "file": "work/runtime/fit_class_4.png",
+      "sha256": "65b64b90caa630f269e121ed07ddd06c7dc97fb17d233823eef85aa45d745ec6"
+    },
+    {
+      "file": "work/runtime/fit_class_5.png",
+      "sha256": "48664fb4e868b7c465eb353950561af11ad872464e105847510d2b67b30cf3a7"
+    },
+    {
+      "file": "work/runtime/fit_stat_0.png",
+      "sha256": "4a82125eb6641d0f33b6904720297c8056e0f52977800f9eed212a31f120befa"
+    },
+    {
+      "file": "work/runtime/fit_stat_1.png",
+      "sha256": "d0e88cdaec192675d030dab1d3609346ee003bb660bc68fa98ad74cdbe3c5f62"
+    },
+    {
+      "file": "work/runtime/fit_stat_2.png",
+      "sha256": "788a88d12771ac1a3d37b0a50e4097fa16cb26a6895a261a20c95417568b5de6"
+    },
+    {
+      "file": "work/runtime/fit_stat_3.png",
+      "sha256": "fb13cc8c213382f71dadeae8412427f942154ac395a9d5fb524d8cd38eff2463"
+    },
+    {
+      "file": "work/runtime/fit_weapon_battler_0.png",
+      "sha256": "f9ba9bd1a0b041aa75ec62fb9be55ff0e84cae72f40e883655f44ab74aca488c"
+    },
+    {
+      "file": "work/runtime/fit_weapon_battler_1.png",
+      "sha256": "868cd6052556e28629eea69a97f75cf0e5a2ad8a316ac933b728935a856e20a2"
+    },
+    {
+      "file": "work/runtime/fit_weapon_battler_2.png",
+      "sha256": "d1944c36ecd587be3c7cc74ea95f5ac8f190c41b2b19ead804911f0922f97f83"
+    },
+    {
+      "file": "work/runtime/fit_weapon_coars_0.png",
+      "sha256": "5cfdbb194c83139975f6f2e29d6066e1e17aa3add14de0f6a19dee089fdbf648"
+    },
+    {
+      "file": "work/runtime/fit_weapon_coars_1.png",
+      "sha256": "4ce12cf786788f6f8914cb5d52ecd73b2f4a89b51584f4bc4fefa0b268d7164a"
+    },
+    {
+      "file": "work/runtime/fit_weapon_gunnas_0.png",
+      "sha256": "9b8e63dc547459b715c33e2aa2cfb90d7b6061afe84a74fa3b23f916ffc19776"
+    },
+    {
+      "file": "work/runtime/fit_weapon_gunnas_1.png",
+      "sha256": "4956a3bba703bbd108b6fd11d8823eca49286f198c41d311c95dfbee46219dd2"
+    },
+    {
+      "file": "work/runtime/fit_weapon_kampus_0.png",
+      "sha256": "e472fc32feaa9e65b6a6432c6d3a1b8d656171f549ac7d00ed2bed6791e87ae8"
+    },
+    {
+      "file": "work/runtime/fit_weapon_kampus_1.png",
+      "sha256": "fcbe18ad749da543c2190bd0769bbf610ef6bc4e201f1836446c55ec5a0e9887"
+    },
+    {
+      "file": "work/runtime/fit_weapon_kampus_2.png",
+      "sha256": "2e8dba7ec63bc1c9edfec6aeec07b91e908db0de42901040743ecf8b9ee31a3a"
+    },
+    {
+      "file": "work/runtime/fit_weapon_somas_0.png",
+      "sha256": "643dc27251030a99801afd647cfe566fe087b3d064f8580d8ab2aae75b27df7d"
+    }
+  ],
+  "processes_closed": true,
+  "save_files": [
+    {
+      "name": "SomaKR.sav",
+      "bytes": 65536,
+      "sha256": "95f5f24a42782e81a6ef4c9d3dcf940eb6bb10abd2b80ec0e8dfdf1f122a078c"
+    }
+  ],
+  "previous_build_evidence": [
+    "work/runtime_validation_previous.json",
+    "work/runtime_validation_1_0_1.json"
+  ],
+  "font_adjustment": {
+    "font": "Galmuri9",
+    "native_ink": [
+      9,
+      9
+    ],
+    "korean_advance": 10,
+    "previous_korean_advance": 12,
+    "description_count": 34,
+    "max_line_width": 120,
+    "max_lines": 7,
+    "scaled": false,
+    "scope": "캐릭터 생성 설명만 전용 글리프 사용"
+  },
+  "note": "1.0.2 ROM 해시와 생성 화면 캡처의 이전 검증. 실행 이벤트 파일은 후속 검사에서 교체됐다.",
+  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장과 실행 상태 파일은 배포하지 않는다."
+}

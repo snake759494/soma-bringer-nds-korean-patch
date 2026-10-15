@@ -1,0 +1,514 @@
+{
+  "status": "translation_complete",
+  "checks": [
+    {
+      "name": "원본 SHA-256",
+      "passed": true
+    },
+    {
+      "name": "빌드 SHA-256",
+      "passed": true
+    },
+    {
+      "name": "수정 범위 밖 내부 파일 547개 비교",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 0 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 1 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 2 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 3 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 4 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 5 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 6 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "외부 오버레이 7 고정 슬롯·나머지 전체 바이트",
+      "passed": true
+    },
+    {
+      "name": "오버레이 로드 주소·메타데이터 유지",
+      "passed": true
+    },
+    {
+      "name": "저장 알림 네이티브 글자 폭·진행 화살표 여백",
+      "passed": true
+    },
+    {
+      "name": "외부 ARM9 크기 유지",
+      "passed": true
+    },
+    {
+      "name": "NDS 배너 한글 제목과 CRC",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 756984",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757021",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757060",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757124",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757173",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757202",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 757231",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI b8600",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI b9b46",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI b9b4b",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI bcf2b",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI bcf44",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI bcf5c",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI bd152",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be908",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be913",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be91e",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be92b",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be935",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be93d",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be946",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be94d",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be9bd",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI beaaf",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI bfe21",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI b85e0",
+      "passed": true
+    },
+    {
+      "name": "ARM9 추가 UI be9aa",
+      "passed": true
+    },
+    {
+      "name": "ARM9 고정 슬롯 밖 명령·데이터 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 203 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 203 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 204 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 204 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 205 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 205 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 206 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 206 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 207 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 207 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 208 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 208 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DB 209 참조표 유지",
+      "passed": true
+    },
+    {
+      "name": "DB 209 문자열 풀",
+      "passed": true
+    },
+    {
+      "name": "DAT 415 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 415 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 417 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 417 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 423 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 423 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 425 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 425 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 431 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 431 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 443 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 443 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 444 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 444 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 445 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 445 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 446 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 446 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 447 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 447 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 448 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 448 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 449 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 449 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 450 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 450 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 451 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 451 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 452 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 452 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 453 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 453 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 454 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 454 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 455 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 455 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 456 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 456 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 457 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 457 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 458 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 458 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 459 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 459 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "DAT 460 항목 수 유지",
+      "passed": true
+    },
+    {
+      "name": "DAT 460 전 포인터·문자열",
+      "passed": true
+    },
+    {
+      "name": "데이터베이스 전 문자열·수치·ID 필드",
+      "passed": true
+    },
+    {
+      "name": "보조 PACK 전 문자열·수치·ID 필드",
+      "passed": true
+    },
+    {
+      "name": "타이틀·영상 넘김 그림 글자 읽기 복원",
+      "passed": true
+    },
+    {
+      "name": "모델 아카이브 2266항목 수와 ID 유지",
+      "passed": true
+    },
+    {
+      "name": "그림 글자 텍스처 28개와 다른 모델·좌표·팔레트 보존",
+      "passed": true
+    },
+    {
+      "name": "대사 스크립트 ID와 인덱스 개수",
+      "passed": true
+    },
+    {
+      "name": "전체 948개 스크립트 명령·대사 포인터·숫자 필드",
+      "passed": true
+    },
+    {
+      "name": "원본 글리프·메트릭 전부 보존",
+      "passed": true
+    },
+    {
+      "name": "한글 코드 충돌 없음",
+      "passed": true
+    },
+    {
+      "name": "한글 글리프 누락 없음",
+      "passed": true
+    },
+    {
+      "name": "전체 대사 일본어 포함 슬롯 미번역 0",
+      "passed": true
+    },
+    {
+      "name": "데이터베이스 일본어 포함 슬롯 미번역 0",
+      "passed": true
+    },
+    {
+      "name": "메뉴·용어집·상세 도움말 일본어 포함 슬롯 미번역 0",
+      "passed": true
+    },
+    {
+      "name": "레이아웃 UI·이름 음절표 미번역 0",
+      "passed": true
+    },
+    {
+      "name": "실행부 독립 재탐색 미검토 후보 0",
+      "passed": true
+    },
+    {
+      "name": "전체 번역 원고 일본어 문자 잔존 0",
+      "passed": true
+    },
+    {
+      "name": "캐릭터 생성 설명 34개 폭 120픽셀·7행 이내",
+      "passed": true
+    },
+    {
+      "name": "갈무리9 전용 글리프와 좁은 문자 메트릭",
+      "passed": true
+    },
+    {
+      "name": "전체 창 유형별 문자열 슬롯 검사 완료",
+      "passed": true
+    },
+    {
+      "name": "폭·행 수 보정 원고 전부 빌드 적용",
+      "passed": true
+    },
+    {
+      "name": "작은 글꼴의 제어 태그·서식 지정자 바이트 보존",
+      "passed": true
+    }
+  ],
+  "passed": 124,
+  "dialogue_fields_checked": 15516,
+  "dialogue_fields_translated_including_repeated_names": 9324,
+  "database_fields_checked": 3227,
+  "database_japanese_untranslated": 0,
+  "dictionary_unique_sources": 10513,
+  "build_sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
+  "runtime_full_playthrough": false,
+  "untranslated_dialogue_string_slots": 0,
+  "notes": [
+    "대사 번역 항목 수에는 반복되는 인물명이 포함됨",
+    "번역 완료와 전체 플레이 검증은 별도이며 전체 플레이·실기는 미검증"
+  ]
+}

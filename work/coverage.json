@@ -1,0 +1,266 @@
+{
+  "status": "translation_complete",
+  "dictionary_unique_sources": 10513,
+  "resources": [
+    {
+      "file": "data/db/database.dad",
+      "japanese_slots": 2125,
+      "translated": 2125,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/cf/scda.sd",
+      "japanese_slots": 9320,
+      "translated": 9320,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/laystr.db",
+      "japanese_slots": 167,
+      "translated": 167,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/mesys2.db",
+      "japanese_slots": 3,
+      "translated": 3,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/meTutorial.db",
+      "japanese_slots": 7,
+      "translated": 7,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/sttstr.db",
+      "japanese_slots": 55,
+      "translated": 55,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/titMdl.db",
+      "japanese_slots": 0,
+      "translated": 0,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/titSinario.db",
+      "japanese_slots": 0,
+      "translated": 0,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/layout/jp/titstr.db",
+      "japanese_slots": 156,
+      "translated": 156,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/evtview.dat",
+      "japanese_slots": 143,
+      "translated": 143,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/locamap.dat",
+      "japanese_slots": 54,
+      "translated": 54,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/menutxt.dat",
+      "japanese_slots": 350,
+      "translated": 350,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/questlog.dat",
+      "japanese_slots": 237,
+      "translated": 237,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/soltxt.dat",
+      "japanese_slots": 118,
+      "translated": 118,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/subquest.dat",
+      "japanese_slots": 61,
+      "translated": 61,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/systxt.dat",
+      "japanese_slots": 10,
+      "translated": 10,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tutotxt.dat",
+      "japanese_slots": 18,
+      "translated": 18,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic.dat",
+      "japanese_slots": 86,
+      "translated": 86,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic1.dat",
+      "japanese_slots": 61,
+      "translated": 61,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic2.dat",
+      "japanese_slots": 46,
+      "translated": 46,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic3.dat",
+      "japanese_slots": 43,
+      "translated": 43,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic4.dat",
+      "japanese_slots": 38,
+      "translated": 38,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic5.dat",
+      "japanese_slots": 16,
+      "translated": 16,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic6.dat",
+      "japanese_slots": 15,
+      "translated": 15,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/dic/dic7.dat",
+      "japanese_slots": 0,
+      "translated": 0,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto.dat",
+      "japanese_slots": 58,
+      "translated": 58,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto1.dat",
+      "japanese_slots": 16,
+      "translated": 16,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto2.dat",
+      "japanese_slots": 22,
+      "translated": 22,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto3.dat",
+      "japanese_slots": 30,
+      "translated": 30,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto4.dat",
+      "japanese_slots": 14,
+      "translated": 14,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto5.dat",
+      "japanese_slots": 12,
+      "translated": 12,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/menu/tuto/tuto6.dat",
+      "japanese_slots": 10,
+      "translated": 10,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "data/_prog/tkato/pack.dat",
+      "japanese_slots": 133,
+      "translated": 133,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "code/arm9",
+      "japanese_slots": 20,
+      "translated": 20,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "code/overlay3",
+      "japanese_slots": 4,
+      "translated": 4,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "code/overlay4",
+      "japanese_slots": 2,
+      "translated": 2,
+      "remaining": 0,
+      "remaining_characters": 0
+    },
+    {
+      "file": "code/overlay5",
+      "japanese_slots": 1,
+      "translated": 1,
+      "remaining": 0,
+      "remaining_characters": 0
+    }
+  ],
+  "pending_dialogue_unique": 0
+}

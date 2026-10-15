@@ -1,0 +1,427 @@
+{
+  "resources": [
+    {
+      "resource_index": 1090,
+      "texture": "moji00-32",
+      "source": "惑星を抱く大いなる環[リング]―",
+      "translation": "행성을 품은 거대한 고리―",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 2800,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 1090,
+      "texture": "moji01",
+      "source": "人々はその温もりの下",
+      "translation": "사람들은 그 온기 아래",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 6896,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 1090,
+      "texture": "moji02-32",
+      "source": "大気に満ちる力[ソーマ]に包まれて",
+      "translation": "대기에 가득한 힘[소마]에 싸여",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 10992,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 1090,
+      "texture": "moji03",
+      "source": "眠り",
+      "translation": "잠들고",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 15088,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 1090,
+      "texture": "moji04",
+      "source": "目覚め",
+      "translation": "깨어나며",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 19184,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 1090,
+      "texture": "moji05",
+      "source": "生きていく",
+      "translation": "살아간다",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        16
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 23280,
+      "pixel_bytes": 4096
+    },
+    {
+      "resource_index": 2110,
+      "texture": "moji001-32",
+      "source": "遺跡の街",
+      "translation": "유적의 도시",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2111,
+      "texture": "moji002-32",
+      "source": "暴走",
+      "translation": "폭주",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2112,
+      "texture": "moji003-32",
+      "source": "嵐の中へ",
+      "translation": "폭풍 속으로",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2113,
+      "texture": "moji004-32",
+      "source": "古の護り手",
+      "translation": "태고의 수호자",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2114,
+      "texture": "moji005-32",
+      "source": "呪縛の円環",
+      "translation": "저주의 고리",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2115,
+      "texture": "moji006-32",
+      "source": "ここよりはるか",
+      "translation": "이곳에서 아득히",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2116,
+      "texture": "moji007-32",
+      "source": "樹海の少女",
+      "translation": "수해의 소녀",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2117,
+      "texture": "extra-b",
+      "source": "いつかどこかで",
+      "translation": "언젠가 어딘가에서",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2118,
+      "texture": "extra-d",
+      "source": "ささやきの住むところ",
+      "translation": "속삭임이 깃든 곳",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2119,
+      "texture": "extra-c",
+      "source": "遠き帰路",
+      "translation": "머나먼 귀로",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2120,
+      "texture": "extra-a",
+      "source": "他のモノ",
+      "translation": "다른 존재",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2139,
+      "texture": "opm-001-32",
+      "source": "バルネア大陸が南方の地ベル・カント 俺は今 ベル・カントと外界とを隔てる 巨壁を登っている",
+      "translation": "바르네아 대륙 남쪽 벨 칸토.\n나는 지금\n벨 칸토와 바깥세계를 가르는\n거대한 벽을 오르고 있다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        128
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 32768
+    },
+    {
+      "resource_index": 2140,
+      "texture": "opm-002-32",
+      "source": "自然物とも人工物にも見えるその巨壁 人工物だとしたら 誰がいつ造ったのか それは誰にも知りようがない",
+      "translation": "자연물인지 인공물인지 모를 거대한 벽.\n설령 인공물이라 해도\n누가 언제 세웠는지\n아무도 알 길이 없다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        128
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 32768
+    },
+    {
+      "resource_index": 2141,
+      "texture": "opm-003-32",
+      "source": "だけど俺は今ここにいる― 彼女と約束したから",
+      "translation": "하지만 난 지금 이곳에 있다―\n그녀와 약속했으니까.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2142,
+      "texture": "opm-004-32",
+      "source": "3年前― 俺達が住む世界 トルヴェールの西に位置する 大陸バルネアは ビジターと呼ばれる 謎の生命体の侵略を受けていた",
+      "translation": "3년 전―\n우리가 사는 세계\n트루베르의 서쪽에 있는\n바르네아 대륙은\n비지터라 불리는\n미지의 생명체에게 침략받고 있었다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        128
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 32768
+    },
+    {
+      "resource_index": 2143,
+      "texture": "opm-005-32",
+      "source": "多くの街がビジターによって 壊滅させられ そこに住まう人達は皆 日々怯えて暮らしていた",
+      "translation": "수많은 마을이 비지터에게\n파괴되었고\n그곳에 살던 사람들은 모두\n매일 공포 속에서 살아가고 있었다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        128
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 32768
+    },
+    {
+      "resource_index": 2144,
+      "texture": "opm-006-32",
+      "source": "そのビジターを討伐するために設立された 軍事組織ファルズフ 当時の俺はファルズフに属する 新米の兵士だった",
+      "translation": "비지터를 토벌하고자 세워진\n군사 조직 파르즈프.\n당시 나는 파르즈프 소속의\n신참 병사였다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        128
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 32768
+    },
+    {
+      "resource_index": 2145,
+      "texture": "opm-007-32",
+      "source": "忘れもしないその最初の任務 ジュネル大森林の調査 そこで俺は―",
+      "translation": "잊을 수 없는 첫 임무,\n주넬 대삼림 조사.\n그리고 그곳에서 나는―",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2146,
+      "texture": "opm-008-32",
+      "source": "彼女[イデア]と出会ったんだ",
+      "translation": "그녀, 이데아를 만났다.",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2161,
+      "texture": "extraend8-32",
+      "source": "いつかどこかで",
+      "translation": "언젠가 어딘가에서",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2162,
+      "texture": "extraend9-32",
+      "source": "ささやきの住むところ",
+      "translation": "속삭임이 깃든 곳",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    },
+    {
+      "resource_index": 2163,
+      "texture": "extraend10-32",
+      "source": "遠き帰路",
+      "translation": "머나먼 귀로",
+      "font": "Galmuri11",
+      "scaled": false,
+      "dimensions": [
+        256,
+        64
+      ],
+      "palette_unchanged": true,
+      "pixel_offset": 700,
+      "pixel_bytes": 16384
+    }
+  ],
+  "archive_entries_verified": 2266,
+  "unchanged_entries": 2243,
+  "size": 74541056
+}

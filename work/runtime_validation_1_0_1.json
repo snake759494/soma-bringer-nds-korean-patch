@@ -1,0 +1,56 @@
+{
+  "status": "translation_complete",
+  "version": "1.0.1",
+  "sha256": "cead06ca1aa55cb40964e3ba09cedff834a7aac01690f2e8afc026183dbfb1d6",
+  "rom": "Soma Bringer (Korean).nds",
+  "emulator": "py-desmume / DeSmuME 0.9.12",
+  "background": true,
+  "native_window_created": false,
+  "input_method": "internal keypad/touch API",
+  "cold_boot": true,
+  "confirmed": [
+    "수정 빌드의 새 코어 콜드부팅과 한글 타이틀·메뉴 표시",
+    "기존 저장 데이터 불러오기, 프로필 가·벨트·바틀라스와 다음 레벨 경험치 182 유지",
+    "필드 진입과 상태창 표시"
+  ],
+  "not_tested": [
+    "추가 전원 종료 안내의 실제 오류 발생 화면",
+    "전체 플레이",
+    "멀티플레이 통신",
+    "실기"
+  ],
+  "screenshots": [
+    {
+      "file": "work/runtime/revision1_title.png",
+      "sha256": "8f73c0040242447ad5abca0a771b03ef35bccbdab401210703164ea68235d393"
+    },
+    {
+      "file": "work/runtime/revision1_main.png",
+      "sha256": "db8035cf7962eb0c1b48a4a3546cd5ac4bafd99e33bb709f78319de4e6056e73"
+    },
+    {
+      "file": "work/runtime/revision1_files.png",
+      "sha256": "b0518fec30e4df3318eac06f8b44184e7a9ffcc61dbdfceade0caaf5ed6a2260"
+    },
+    {
+      "file": "work/runtime/revision1_field.png",
+      "sha256": "891d151b71a18f4f0e91475f4bd9d7c6520e82915286f189454cafd5662b5986"
+    },
+    {
+      "file": "work/runtime/revision1_status.png",
+      "sha256": "2894a39043b90d90f47ea4443f65e59ad70253a543e29081445ac9548d80d53c"
+    }
+  ],
+  "processes_closed": true,
+  "save_files": [
+    {
+      "name": "SomaKR.sav",
+      "bytes": 65536,
+      "sha256": "c4b4cc1aff7324839bb839225059d69a40024a71e3539b4f471832f5c6a6a386"
+    }
+  ],
+  "previous_build_evidence": "work/runtime_validation_previous.json",
+  "newly_fixed_runtime_triggered": false,
+  "note": "1.0.1 해시와 촬영 이미지의 이전 검증 기록. 해당 실행 이벤트 파일은 후속 검사에서 교체됐다.",
+  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장과 실행 상태 파일은 배포하지 않는다."
+}

@@ -1,0 +1,367 @@
+{
+  "original_glyphs": 1516,
+  "added_glyphs": 1730,
+  "added_hangul_glyphs": 1150,
+  "compact_glyphs": 580,
+  "total_glyphs": 3246,
+  "cell": [
+    12,
+    12
+  ],
+  "ink": [
+    11,
+    11
+  ],
+  "font": "Galmuri11 v2.40.4",
+  "scaled": false,
+  "decoded_bytes": 71680,
+  "code_ui_slots": 27,
+  "status": "translation_complete",
+  "translations_in_dictionary": 10513,
+  "resources": [
+    {
+      "id": 4,
+      "file": "data/_prog/tkato/pack.dat",
+      "translated": 133,
+      "source_bytes": 6180,
+      "output_bytes": 6100
+    },
+    {
+      "id": 8,
+      "file": "data/db/database.dad",
+      "translated": 2125,
+      "source_bytes": 180500,
+      "output_bytes": 177428
+    },
+    {
+      "id": 203,
+      "file": "data/layout/jp/laystr.db",
+      "translated": 167,
+      "source_bytes": 5680,
+      "output_bytes": 5424
+    },
+    {
+      "id": 204,
+      "file": "data/layout/jp/mesys2.db",
+      "translated": 3,
+      "source_bytes": 128,
+      "output_bytes": 128
+    },
+    {
+      "id": 205,
+      "file": "data/layout/jp/meTutorial.db",
+      "translated": 7,
+      "source_bytes": 1328,
+      "output_bytes": 1216
+    },
+    {
+      "id": 206,
+      "file": "data/layout/jp/sttstr.db",
+      "translated": 55,
+      "source_bytes": 848,
+      "output_bytes": 768
+    },
+    {
+      "id": 207,
+      "file": "data/layout/jp/titMdl.db",
+      "translated": 0,
+      "source_bytes": 352,
+      "output_bytes": 352
+    },
+    {
+      "id": 208,
+      "file": "data/layout/jp/titSinario.db",
+      "translated": 0,
+      "source_bytes": 1920,
+      "output_bytes": 1920
+    },
+    {
+      "id": 209,
+      "file": "data/layout/jp/titstr.db",
+      "translated": 156,
+      "source_bytes": 9872,
+      "output_bytes": 9760
+    },
+    {
+      "id": 415,
+      "file": "data/menu/evtview.dat",
+      "translated": 143,
+      "source_bytes": 4096,
+      "output_bytes": 4096
+    },
+    {
+      "id": 417,
+      "file": "data/menu/locamap.dat",
+      "translated": 54,
+      "source_bytes": 1536,
+      "output_bytes": 1536
+    },
+    {
+      "id": 423,
+      "file": "data/menu/menutxt.dat",
+      "translated": 350,
+      "source_bytes": 8192,
+      "output_bytes": 7680
+    },
+    {
+      "id": 425,
+      "file": "data/menu/questlog.dat",
+      "translated": 237,
+      "source_bytes": 20480,
+      "output_bytes": 19456
+    },
+    {
+      "id": 431,
+      "file": "data/menu/soltxt.dat",
+      "translated": 118,
+      "source_bytes": 6144,
+      "output_bytes": 5632
+    },
+    {
+      "id": 443,
+      "file": "data/menu/subquest.dat",
+      "translated": 61,
+      "source_bytes": 4608,
+      "output_bytes": 4096
+    },
+    {
+      "id": 444,
+      "file": "data/menu/systxt.dat",
+      "translated": 10,
+      "source_bytes": 512,
+      "output_bytes": 512
+    },
+    {
+      "id": 445,
+      "file": "data/menu/tutotxt.dat",
+      "translated": 18,
+      "source_bytes": 4096,
+      "output_bytes": 4096
+    },
+    {
+      "id": 446,
+      "file": "data/menu/dic/dic.dat",
+      "translated": 86,
+      "source_bytes": 2560,
+      "output_bytes": 2048
+    },
+    {
+      "id": 447,
+      "file": "data/menu/dic/dic1.dat",
+      "translated": 61,
+      "source_bytes": 20992,
+      "output_bytes": 18944
+    },
+    {
+      "id": 448,
+      "file": "data/menu/dic/dic2.dat",
+      "translated": 46,
+      "source_bytes": 12800,
+      "output_bytes": 11776
+    },
+    {
+      "id": 449,
+      "file": "data/menu/dic/dic3.dat",
+      "translated": 43,
+      "source_bytes": 11776,
+      "output_bytes": 10752
+    },
+    {
+      "id": 450,
+      "file": "data/menu/dic/dic4.dat",
+      "translated": 38,
+      "source_bytes": 9728,
+      "output_bytes": 9216
+    },
+    {
+      "id": 451,
+      "file": "data/menu/dic/dic5.dat",
+      "translated": 16,
+      "source_bytes": 5632,
+      "output_bytes": 5120
+    },
+    {
+      "id": 452,
+      "file": "data/menu/dic/dic6.dat",
+      "translated": 15,
+      "source_bytes": 5632,
+      "output_bytes": 5120
+    },
+    {
+      "id": 453,
+      "file": "data/menu/dic/dic7.dat",
+      "translated": 0,
+      "source_bytes": 512,
+      "output_bytes": 512
+    },
+    {
+      "id": 454,
+      "file": "data/menu/tuto/tuto.dat",
+      "translated": 58,
+      "source_bytes": 2048,
+      "output_bytes": 1536
+    },
+    {
+      "id": 455,
+      "file": "data/menu/tuto/tuto1.dat",
+      "translated": 16,
+      "source_bytes": 4096,
+      "output_bytes": 3584
+    },
+    {
+      "id": 456,
+      "file": "data/menu/tuto/tuto2.dat",
+      "translated": 22,
+      "source_bytes": 8192,
+      "output_bytes": 7680
+    },
+    {
+      "id": 457,
+      "file": "data/menu/tuto/tuto3.dat",
+      "translated": 30,
+      "source_bytes": 12288,
+      "output_bytes": 10240
+    },
+    {
+      "id": 458,
+      "file": "data/menu/tuto/tuto4.dat",
+      "translated": 14,
+      "source_bytes": 3072,
+      "output_bytes": 2560
+    },
+    {
+      "id": 459,
+      "file": "data/menu/tuto/tuto5.dat",
+      "translated": 12,
+      "source_bytes": 3072,
+      "output_bytes": 2560
+    },
+    {
+      "id": 460,
+      "file": "data/menu/tuto/tuto6.dat",
+      "translated": 10,
+      "source_bytes": 2048,
+      "output_bytes": 1536
+    },
+    {
+      "id": 531,
+      "file": "data/title/head_b.dad",
+      "translated": 1,
+      "source_bytes": 640,
+      "output_bytes": 2366
+    },
+    {
+      "id": 532,
+      "file": "data/title/head_s.dad",
+      "translated": 1,
+      "source_bytes": 544,
+      "output_bytes": 2366
+    },
+    {
+      "id": 536,
+      "file": "data/title/multi_b.dad",
+      "translated": 1,
+      "source_bytes": 672,
+      "output_bytes": 2366
+    },
+    {
+      "id": 537,
+      "file": "data/title/multi_s.dad",
+      "translated": 1,
+      "source_bytes": 608,
+      "output_bytes": 2366
+    },
+    {
+      "id": 539,
+      "file": "data/title/single_b.dad",
+      "translated": 1,
+      "source_bytes": 768,
+      "output_bytes": 2366
+    },
+    {
+      "id": 540,
+      "file": "data/title/single_s.dad",
+      "translated": 1,
+      "source_bytes": 640,
+      "output_bytes": 2366
+    },
+    {
+      "id": 542,
+      "file": "data/title/sound_b.dad",
+      "translated": 1,
+      "source_bytes": 608,
+      "output_bytes": 2366
+    },
+    {
+      "id": 543,
+      "file": "data/title/sound_s.dad",
+      "translated": 1,
+      "source_bytes": 544,
+      "output_bytes": 2366
+    },
+    {
+      "id": 545,
+      "file": "data/title/streo_b.dad",
+      "translated": 1,
+      "source_bytes": 608,
+      "output_bytes": 2366
+    },
+    {
+      "id": 546,
+      "file": "data/title/streo_s.dad",
+      "translated": 1,
+      "source_bytes": 512,
+      "output_bytes": 2366
+    },
+    {
+      "id": 80,
+      "file": "data/evt/icon/Evskp.ntp",
+      "translated": 1,
+      "source_bytes": 560,
+      "output_bytes": 560
+    },
+    {
+      "id": 541,
+      "file": "data/title/somabringer.dad",
+      "translated": 1,
+      "source_bytes": 23968,
+      "output_bytes": 37466
+    },
+    {
+      "id": 86,
+      "file": "data/img/mdl.fat",
+      "translated": 1,
+      "source_bytes": 18432,
+      "output_bytes": 18432
+    },
+    {
+      "id": 87,
+      "file": "data/img/mdl.img",
+      "translated": 1,
+      "source_bytes": 74118144,
+      "output_bytes": 74541056
+    },
+    {
+      "id": 6,
+      "file": "data/cf/schead.sh",
+      "translated": 1,
+      "source_bytes": 3840,
+      "output_bytes": 3840
+    },
+    {
+      "id": 5,
+      "file": "data/cf/scda.sd",
+      "source_bytes": 2071680,
+      "output_bytes": 2027776,
+      "translated": 9324,
+      "scripts": 948,
+      "modified_scripts": 508,
+      "bytecode_prefixes_preserved": true,
+      "skipped_for_size": []
+    }
+  ],
+  "source_sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f",
+  "output_sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
+  "output_bytes": 128735688,
+  "readback_equal": true
+}

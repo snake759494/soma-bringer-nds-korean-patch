@@ -1,0 +1,164 @@
+[
+  {
+    "region": "arm9",
+    "offset": "b8600",
+    "ja": "通信エラーが発生しました",
+    "ko": "통신 오류"
+  },
+  {
+    "region": "arm9",
+    "offset": "b9b46",
+    "ja": "はい",
+    "ko": "예"
+  },
+  {
+    "region": "arm9",
+    "offset": "b9b4b",
+    "ja": "いいえ",
+    "ko": "아니오"
+  },
+  {
+    "region": "arm9",
+    "offset": "bcf2b",
+    "ja": "<d2,7>インフォメーション",
+    "ko": "<d2,7>안내"
+  },
+  {
+    "region": "arm9",
+    "offset": "bcf44",
+    "ja": "ボス戦へ突入しますか?",
+    "ko": "보스전에 갈까요?"
+  },
+  {
+    "region": "arm9",
+    "offset": "bcf5c",
+    "ja": "スキップしますか?",
+    "ko": "건너뛸까요?"
+  },
+  {
+    "region": "arm9",
+    "offset": "bd152",
+    "ja": "ボス戦へ突入しますか?",
+    "ko": "보스전에 갈까요?"
+  },
+  {
+    "region": "arm9",
+    "offset": "be908",
+    "ja": "固定メモリ",
+    "ko": "고정메모리"
+  },
+  {
+    "region": "arm9",
+    "offset": "be913",
+    "ja": "自由メモリ",
+    "ko": "가용메모리"
+  },
+  {
+    "region": "arm9",
+    "offset": "be91e",
+    "ja": "固定ポリゴン",
+    "ko": "고정폴리곤"
+  },
+  {
+    "region": "arm9",
+    "offset": "be92b",
+    "ja": "メインOBP",
+    "ko": "주화면OBP"
+  },
+  {
+    "region": "arm9",
+    "offset": "be935",
+    "ja": "サブOBP",
+    "ko": "보조OBP"
+  },
+  {
+    "region": "arm9",
+    "offset": "be93d",
+    "ja": "メインBG",
+    "ko": "주화면BG"
+  },
+  {
+    "region": "arm9",
+    "offset": "be946",
+    "ja": "サブBG",
+    "ko": "보조BG"
+  },
+  {
+    "region": "arm9",
+    "offset": "be94d",
+    "ja": "Ｖウィンドウ",
+    "ko": "V창"
+  },
+  {
+    "region": "arm9",
+    "offset": "be9bd",
+    "ja": "大容量メモリ（ミニマップ、武器）",
+    "ko": "대용량메모리(미니맵·무기)"
+  },
+  {
+    "region": "arm9",
+    "offset": "beaaf",
+    "ja": "スクロールバー",
+    "ko": "스크롤바"
+  },
+  {
+    "region": "arm9",
+    "offset": "bfe21",
+    "ja": "エラー",
+    "ko": "오류"
+  },
+  {
+    "region": "overlay3",
+    "offset": "15638",
+    "ja": "セーブ中です",
+    "ko": "저장 중"
+  },
+  {
+    "region": "overlay3",
+    "offset": "15664",
+    "ja": "セーブに失敗しました",
+    "ko": "저장 실패"
+  },
+  {
+    "region": "overlay3",
+    "offset": "1593b",
+    "ja": "セーブが完了しました",
+    "ko": "저장했습니다"
+  },
+  {
+    "region": "overlay3",
+    "offset": "15950",
+    "ja": "セーブに失敗しました",
+    "ko": "저장 실패"
+  },
+  {
+    "region": "overlay4",
+    "offset": "b9a0",
+    "ja": "サポート外です",
+    "ko": "지원 불가"
+  },
+  {
+    "region": "overlay4",
+    "offset": "b9af",
+    "ja": "サポート外です",
+    "ko": "지원 불가"
+  },
+  {
+    "region": "overlay5",
+    "offset": "cc73",
+    "ja": "セーブ中です",
+    "ko": "저장 중"
+  },
+  {
+    "region": "arm9",
+    "offset": "b85e0",
+    "ja": "本体の電源をOFFにしてください",
+    "ko": "본체의 전원을 꺼 주세요"
+  },
+  {
+    "region": "arm9",
+    "offset": "be9aa",
+    "ja": "ＰＣ破壊用ＶＲＡＭ",
+    "ko": "PC파괴용VRAM"
+  }
+]

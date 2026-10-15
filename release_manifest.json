@@ -1,0 +1,35 @@
+{
+  "game": "소마 브링거",
+  "platform": "Nintendo DS",
+  "game_code": "YBSJ",
+  "version": "1.0.3",
+  "tag": "v1.0.3",
+  "repository": "snake759494/soma-bringer-nds-korean-patch",
+  "release_asset": {
+    "name": "Soma_Bringer_KR.xdelta",
+    "bytes": 1222463,
+    "sha256": "96f9d9510207b257f38f24d1bebb754850abadb3314caa12342e9e7ee28fa50e"
+  },
+  "source": {
+    "name": "Soma Bringer (Japan).nds",
+    "bytes": 134217728,
+    "sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f"
+  },
+  "output": {
+    "name": "Soma Bringer (Korean).nds",
+    "bytes": 128735688,
+    "sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e"
+  },
+  "xdelta_options": [
+    "-0",
+    "-S",
+    "none"
+  ],
+  "reconstruction_matches": true,
+  "static_checks": 124,
+  "geometry_checked_slots": 13428,
+  "geometry_changed_slots": 645,
+  "runtime_full_playthrough": false,
+  "source_rebuild_verified": true,
+  "rebuild_matches_output_sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e"
+}

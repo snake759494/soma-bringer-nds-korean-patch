@@ -1,0 +1,20 @@
+{
+  "status": "translation_complete",
+  "compression_level": 0,
+  "secondary_compression": "none",
+  "reconstruction_matches": true,
+  "files": {
+    "Soma Bringer (Japan).nds": {
+      "bytes": 134217728,
+      "sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f"
+    },
+    "Soma Bringer (Korean).nds": {
+      "bytes": 128735688,
+      "sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e"
+    },
+    "Soma Bringer (Korean).xdelta": {
+      "bytes": 1222463,
+      "sha256": "96f9d9510207b257f38f24d1bebb754850abadb3314caa12342e9e7ee28fa50e"
+    }
+  }
+}

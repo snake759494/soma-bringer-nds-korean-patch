@@ -1,0 +1,97 @@
+{
+  "status": "translation_complete",
+  "rom": "Soma Bringer (Korean).nds",
+  "sha256": "d0f65d35e9fd0f6de4cdcd9f810e1f9f4e22328137da5644781f841a8866f942",
+  "emulator": "py-desmume / DeSmuME 0.9.12",
+  "background": true,
+  "native_window_created": false,
+  "input_method": "DeSmuME internal keypad/touch API; no system keyboard or mouse input",
+  "cold_boot": true,
+  "confirmed": [
+    "새 코어 콜드부팅과 한글 타이틀·메뉴 표시",
+    "한글 프로필 이름과 저장 데이터 불러오기",
+    "실제 필드 진입, 적 이름·피격·공격·처치와 경험치 획득",
+    "시나리오 기록의 한국어 목적·줄거리 표시",
+    "고정 알림창에 한글 저장 완료 문구 전체 표시",
+    "전투 후 저장을 코어 종료·새 프로세스 재실행으로 불러오기: 프로필 가, 벨트·바틀라스, 다음 레벨 경험치 182 유지"
+  ],
+  "not_tested": [
+    "전체 플레이",
+    "멀티플레이 통신",
+    "실기"
+  ],
+  "screenshots": [
+    {
+      "file": "work/runtime/release3_01_title.png",
+      "sha256": "8f73c0040242447ad5abca0a771b03ef35bccbdab401210703164ea68235d393"
+    },
+    {
+      "file": "work/runtime/release3_02_main.png",
+      "sha256": "db8035cf7962eb0c1b48a4a3546cd5ac4bafd99e33bb709f78319de4e6056e73"
+    },
+    {
+      "file": "work/runtime/release3_03_files.png",
+      "sha256": "b0518fec30e4df3318eac06f8b44184e7a9ffcc61dbdfceade0caaf5ed6a2260"
+    },
+    {
+      "file": "work/runtime/release3_05_field.png",
+      "sha256": "2370e45440c398e5ecde7e646682a2f09edfed6945cf7483f37b523d4337d5b4"
+    },
+    {
+      "file": "work/runtime/release3_06_enemy.png",
+      "sha256": "0038099445ca5840977eb4b5d04b22a19d554e6fdc09d55752ce607cd72db2f5"
+    },
+    {
+      "file": "work/runtime/release3_attack_00.png",
+      "sha256": "69de3e0f1dcdb77f1e53cdf155e34d61c6c63e6b6c9ee7fdbd4532b8b1837e05"
+    },
+    {
+      "file": "work/runtime/release3_attack_19.png",
+      "sha256": "cb6efcd38f6ed3c5a5822949a9843748c45f16557e5e8bc2a27fd621ec8adf6a"
+    },
+    {
+      "file": "work/runtime/release3_menu.png",
+      "sha256": "49f758325f11a07c504c645f6d182435e112239306120eb4a4f63bcba25e4613"
+    },
+    {
+      "file": "work/runtime/release3_records.png",
+      "sha256": "bd0820f994c4bee8b112436cef891a2999050621de069b5ee34560bd5cb697ed"
+    },
+    {
+      "file": "work/runtime/release3_saved.png",
+      "sha256": "5efd77f1db5eb2220094fadc17b955f55de9bfc9d9b4ad7d96e3808cb2e6017b"
+    },
+    {
+      "file": "work/runtime/release3_scenario_detail.png",
+      "sha256": "97fe506df7398b4018b65c275a531031940585e95c6f36f1df8ba377112a9222"
+    },
+    {
+      "file": "work/runtime/release3_scenario_log.png",
+      "sha256": "6dfa703cdf54a89d959445db7bda8e5d01150ac5f372c1fbd3559c4c9db4634a"
+    },
+    {
+      "file": "work/runtime/release4_03_files.png",
+      "sha256": "b0518fec30e4df3318eac06f8b44184e7a9ffcc61dbdfceade0caaf5ed6a2260"
+    },
+    {
+      "file": "work/runtime/release4_05_field.png",
+      "sha256": "891d151b71a18f4f0e91475f4bd9d7c6520e82915286f189454cafd5662b5986"
+    },
+    {
+      "file": "work/runtime/release4_06_status.png",
+      "sha256": "2894a39043b90d90f47ea4443f65e59ad70253a543e29081445ac9548d80d53c"
+    }
+  ],
+  "processes_closed": true,
+  "save_files": [
+    {
+      "name": "SomaKR.sav",
+      "bytes": 65536,
+      "sha256": "c4b4cc1aff7324839bb839225059d69a40024a71e3539b4f471832f5c6a6a386"
+    }
+  ],
+  "fresh_core_save_roundtrip": true,
+  "restored_save_sha256": "c4b4cc1aff7324839bb839225059d69a40024a71e3539b4f471832f5c6a6a386",
+  "savestate_used_in_final_runs": false,
+  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장과 실행 상태 파일은 배포하지 않는다."
+}

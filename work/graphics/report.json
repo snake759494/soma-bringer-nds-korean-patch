@@ -1,0 +1,125 @@
+[
+  {
+    "id": 531,
+    "text": "헤드폰",
+    "font": "Galmuri11",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 532,
+    "text": "헤드폰",
+    "font": "Galmuri9",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 536,
+    "text": "멀티플레이",
+    "font": "Galmuri11",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 537,
+    "text": "멀티플레이",
+    "font": "Galmuri9",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 539,
+    "text": "싱글플레이",
+    "font": "Galmuri11",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 540,
+    "text": "싱글플레이",
+    "font": "Galmuri9",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 542,
+    "text": "사운드",
+    "font": "Galmuri11",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 543,
+    "text": "사운드",
+    "font": "Galmuri9",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 545,
+    "text": "스테레오",
+    "font": "Galmuri11",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 546,
+    "text": "스테레오",
+    "font": "Galmuri9",
+    "scaled": false,
+    "dimensions": [
+      128,
+      32
+    ],
+    "palette_unchanged": true
+  },
+  {
+    "id": 80,
+    "text": "START:넘김",
+    "font": "Galmuri9",
+    "scaled": false
+  },
+  {
+    "id": 541,
+    "text": "소마 브링거",
+    "font": "Galmuri9",
+    "scaled": false,
+    "palette_unchanged": true
+  }
+]
