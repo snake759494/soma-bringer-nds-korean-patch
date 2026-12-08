@@ -1,9 +1,9 @@
 {
-  "original_glyphs": 1516,
+  "original_glyphs": 278,
   "added_glyphs": 1730,
   "added_hangul_glyphs": 1150,
   "compact_glyphs": 580,
-  "total_glyphs": 3246,
+  "total_glyphs": 2008,
   "cell": [
     12,
     12
@@ -14,7 +14,7 @@
   ],
   "font": "Galmuri11 v2.40.4",
   "scaled": false,
-  "decoded_bytes": 71680,
+  "decoded_bytes": 44544,
   "code_ui_slots": 27,
   "status": "translation_complete",
   "translations_in_dictionary": 10513,
@@ -248,70 +248,70 @@
       "file": "data/title/head_b.dad",
       "translated": 1,
       "source_bytes": 640,
-      "output_bytes": 2366
+      "output_bytes": 474
     },
     {
       "id": 532,
       "file": "data/title/head_s.dad",
       "translated": 1,
       "source_bytes": 544,
-      "output_bytes": 2366
+      "output_bytes": 435
     },
     {
       "id": 536,
       "file": "data/title/multi_b.dad",
       "translated": 1,
       "source_bytes": 672,
-      "output_bytes": 2366
+      "output_bytes": 522
     },
     {
       "id": 537,
       "file": "data/title/multi_s.dad",
       "translated": 1,
       "source_bytes": 608,
-      "output_bytes": 2366
+      "output_bytes": 477
     },
     {
       "id": 539,
       "file": "data/title/single_b.dad",
       "translated": 1,
       "source_bytes": 768,
-      "output_bytes": 2366
+      "output_bytes": 511
     },
     {
       "id": 540,
       "file": "data/title/single_s.dad",
       "translated": 1,
       "source_bytes": 640,
-      "output_bytes": 2366
+      "output_bytes": 474
     },
     {
       "id": 542,
       "file": "data/title/sound_b.dad",
       "translated": 1,
       "source_bytes": 608,
-      "output_bytes": 2366
+      "output_bytes": 478
     },
     {
       "id": 543,
       "file": "data/title/sound_s.dad",
       "translated": 1,
       "source_bytes": 544,
-      "output_bytes": 2366
+      "output_bytes": 442
     },
     {
       "id": 545,
       "file": "data/title/streo_b.dad",
       "translated": 1,
       "source_bytes": 608,
-      "output_bytes": 2366
+      "output_bytes": 501
     },
     {
       "id": 546,
       "file": "data/title/streo_s.dad",
       "translated": 1,
       "source_bytes": 512,
-      "output_bytes": 2366
+      "output_bytes": 453
     },
     {
       "id": 80,
@@ -325,7 +325,7 @@
       "file": "data/title/somabringer.dad",
       "translated": 1,
       "source_bytes": 23968,
-      "output_bytes": 37466
+      "output_bytes": 23661
     },
     {
       "id": 86,
@@ -339,7 +339,7 @@
       "file": "data/img/mdl.img",
       "translated": 1,
       "source_bytes": 74118144,
-      "output_bytes": 74541056
+      "output_bytes": 74084864
     },
     {
       "id": 6,
@@ -361,7 +361,7 @@
     }
   ],
   "source_sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f",
-  "output_sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
-  "output_bytes": 128735688,
+  "output_sha256": "532ed2f7b2ea538f3c9e8cc0d61c65dfa0f86d2cb57f04a3473af2eef5df04b1",
+  "output_bytes": 128077416,
   "readback_equal": true
 }

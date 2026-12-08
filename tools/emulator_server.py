@@ -33,6 +33,10 @@ def action(a):
  frames(a.get('wait',60))
  if a.get('shot'):e.screenshot().save(out/(a['shot']+'.png'))
  if a.get('save_state'):e.savestate.save_file(str(out/a['save_state']))
+ if 'find32' in a:a['found']=[hex(x) for x in range(0x02000000,0x02400000,2) if e.memory.unsigned.read_long(x)==a['find32']][:200]
+ if 'find16' in a:a['found']=[hex(x) for x in range(0x02000000,0x02400000,2) if e.memory.unsigned.read_short(x)==a['find16']][:400]
+ for addr,val in a.get('poke16',[]):e.memory.write_short(int(addr,16),val)
+ if 'peek' in a:a['peeked']={x:e.memory.unsigned.read_long(int(x,16)) for x in a['peek']}
  events.append(a)
 
 class Handler(BaseHTTPRequestHandler):
@@ -51,7 +55,7 @@ class Handler(BaseHTTPRequestHandler):
     response={'closed':True,'saves':saves}
    else:
     for a in body.get('batch',[body]):action(a)
-    response={'ok':True,'events':len(events),'sha256':sha,'saves':[p.name for p in cache.glob('*.dsv')]}
+    response={'ok':True,'results':[x for x in body.get('batch',[body]) if 'found' in x or 'peeked' in x],'events':len(events),'sha256':sha,'saves':[p.name for p in cache.glob('*.dsv')]}
    data=json.dumps(response).encode();self.send_response(200);self.end_headers();self.wfile.write(data)
   except Exception as ex:
    self.send_response(500);self.end_headers();self.wfile.write(repr(ex).encode())

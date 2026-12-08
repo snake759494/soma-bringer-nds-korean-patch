@@ -1,58 +1,75 @@
 {
+  "version": "1.0.4",
   "status": "translation_complete",
-  "version": "1.0.3",
-  "sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
   "rom": "Soma Bringer (Korean).nds",
+  "sha256": "532ed2f7b2ea538f3c9e8cc0d61c65dfa0f86d2cb57f04a3473af2eef5df04b1",
   "emulator": "py-desmume / DeSmuME 0.9.12",
   "background": true,
   "native_window_created": false,
-  "input_method": "internal keypad/touch API",
+  "input_method": "DeSmuME internal keypad/touch API; no system keyboard or mouse input",
   "cold_boot": true,
+  "source_run": "work/runtime/final_run.json",
   "confirmed": [
-    "최종 ROM의 새 코어 부팅과 기존 저장 불러오기",
-    "메인 메뉴와 기록 선택창의 한국어 표시",
-    "시나리오 기록 목록·목적·줄거리의 표시와 창 내부 줄바꿈",
-    "필드 안내 NPC의 실제 대사창 2행 표시"
+    "새 코어 콜드부팅, 이슈 #1 제보 세이브(R4, 64KB 앞부분) 불러오기와 한글 저장 데이터 선택 화면",
+    "게임 내 저장 후 코어 종료·새 프로세스 재실행으로 저장 불러오기(Act 3 기동도시 중앙 통로)",
+    "이슈 #1: 서 아델 사막 3 진입 후 정상 진행. 이동·탐색·적(레이디 비틀) 조우 확인. 맵 전환 목적지 변수(0x0210CBEC)를 내부 API로 서 아델 사막 3(0x1022)으로 지정하여 진입",
+    "비교: 1.0.3은 같은 조건에서 지역명 표시 후 입력 무반응 멈춤, 일본 원본과 1.0.3+원본 폰트 변형은 정상",
+    "메뉴 첫 화면·상태 표시 한글 정상"
   ],
   "not_tested": [
-    "전체 플레이를 통한 모든 이벤트·메뉴 상태의 실제 재현",
-    "기능이 제한된 초반 저장으로 열 수 없는 장비·어빌리티 세부 메뉴의 실제 표시",
-    "모든 동적 이름·숫자 조합의 실제 표시",
+    "전체 플레이",
     "멀티플레이 통신",
-    "실기"
+    "실기(R4 등 플래시카트) — 이슈 #1 제보자 확인 필요",
+    "서 아델 사막 3 외 다른 고부하 맵 전수 실행"
   ],
   "screenshots": [
     {
-      "file": "work/runtime/windows_title.png",
-      "sha256": "8f73c0040242447ad5abca0a771b03ef35bccbdab401210703164ea68235d393"
+      "file": "work/runtime/final_desert3_enter.png",
+      "sha256": "272757e7210ba8a04e6cee494cf173024236aba54216cf1c6abd81ed93144512"
     },
     {
-      "file": "work/runtime/windows_files.png",
-      "sha256": "c60c0ad1fea68f194c9f39d7000bdc3d97f041b887c4dd1b207a11acd4851618"
+      "file": "work/runtime/final_desert3_explore.png",
+      "sha256": "bff8f6c204da52695b2458a1ba4f2345d2623fb6bc286bc2a37ba879874c73bf"
     },
     {
-      "file": "work/runtime/windows_field.png",
-      "sha256": "5bec8c5bcd9255e301b0884ef8b5d548b3f0ea1153a43fae8310c9c8cce1c27d"
+      "file": "work/runtime/final_desert3_move.png",
+      "sha256": "41b8a1018e7faa7254d4ff806ff4fd8763276f7ef4de251480d5603493d64a70"
     },
     {
-      "file": "work/runtime/windows_menu.png",
-      "sha256": "2894a39043b90d90f47ea4443f65e59ad70253a543e29081445ac9548d80d53c"
+      "file": "work/runtime/final_files.png",
+      "sha256": "6b6fbf1d3872745b57136ca060d57bf4f74c195a3185dc61790f769c7b8a3bf8"
     },
     {
-      "file": "work/runtime/windows_records.png",
-      "sha256": "fda30b3caeb1e7b958c5f240a12bac045710e5adb5cdd306db79d7c7e29fe029"
+      "file": "work/runtime/final_hub.png",
+      "sha256": "d9979cb61da08fb8b36034c540f81c6cc55782071344431255d83f467320d818"
     },
     {
-      "file": "work/runtime/windows_scenario.png",
-      "sha256": "b6a3846687b0854e3fc00e7d18cbf870905e40d2440a5c47ba5108a16cbb9e79"
+      "file": "work/runtime/final_menu.png",
+      "sha256": "16a68c6067ad2721f9489a1f3a1452fe4ab44fd5dec94639b5180365af106f8a"
     },
     {
-      "file": "work/runtime/windows_scenario_detail.png",
-      "sha256": "1d1c845cd47a13d6ccffe36495f7d94fef8bf43747a7b953c6efe8cde750c659"
+      "file": "work/runtime/issue1_japan_desert3_ok.png",
+      "sha256": "b292f65de416a032a42d9820cbb7273075e7329ab553d73546568d73db5d8887"
     },
     {
-      "file": "work/runtime/windows_tutorial_dialogue.png",
-      "sha256": "13f69de0f4c9ada1d97d246f3f526035d17fb7b3b9f4a87f40606f90720f37c7"
+      "file": "work/runtime/issue1_v103_desert3_frozen_a.png",
+      "sha256": "bda1d19480892104423fe329c1994db520a3b764310738d6c6458cf173dbf9ed"
+    },
+    {
+      "file": "work/runtime/issue1_v103_desert3_frozen_b.png",
+      "sha256": "bda1d19480892104423fe329c1994db520a3b764310738d6c6458cf173dbf9ed"
+    },
+    {
+      "file": "work/runtime/issue1_v103_original_font_ok.png",
+      "sha256": "b516450acfbe9156c04636529ec7698ed1b22c7ba0544727f5ac1b8b54d50b58"
+    },
+    {
+      "file": "work/runtime/r104_s1.png",
+      "sha256": "5ba37c160fd2fec4d20ea71b733f7709e0ff6aaa54dd4aba1b2b8609b33296d7"
+    },
+    {
+      "file": "work/runtime/r104_saved.png",
+      "sha256": "0f2cf78ff841aeaaa22610e58d04fdc7d2c6127bb133b6a9af7a863d3510b735"
     }
   ],
   "processes_closed": true,
@@ -60,23 +77,23 @@
     {
       "name": "SomaKR.sav",
       "bytes": 65536,
-      "sha256": "c4b4cc1aff7324839bb839225059d69a40024a71e3539b4f471832f5c6a6a386"
+      "sha256": "b3d53fd217791b91fb1ad25c3f146d78a38d261c470de0e758deeecd65269ab0"
     }
   ],
+  "source_runs": [
+    "work/runtime/save_roundtrip_run.json",
+    "work/runtime/final_run.json"
+  ],
+  "fresh_core_save_roundtrip": true,
+  "restored_save_sha256": "b3d53fd217791b91fb1ad25c3f146d78a38d261c470de0e758deeecd65269ab0",
+  "savestate_used_in_final_runs": false,
+  "issue": "https://github.com/snake759494/soma-bringer-nds-korean-patch/issues/1",
+  "map_entry_method": "맵 전환 중 목적지 변수 0x0210CBEC 하위 16비트를 0x1022(서 아델 사막 3)로 내부 메모리 API로 지정. 세이브스테이트 미사용.",
   "previous_build_evidence": [
+    "work/runtime_validation_1_0_3.json",
     "work/runtime_validation_previous.json",
     "work/runtime_validation_1_0_1.json",
     "work/runtime_validation_1_0_2.json"
   ],
-  "text_geometry_audit": "work/window_audit.json",
-  "text_geometry_summary": {
-    "checked_slots": 13428,
-    "profiles": 15,
-    "changed_unique": 632,
-    "changed_slots": 645,
-    "compact_unique": 277,
-    "unresolved_within_profiles": 0
-  },
-  "note": "전수 검사는 추출 문구의 창 유형별 보수적 폭·원본 행 수 기준이다. 모든 게임 상황에서 창의 실제 좌표를 측정하거나 전체 플레이로 모든 창을 재현했다는 뜻은 아니다.",
-  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장과 실행 상태 파일은 배포하지 않는다."
+  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장(제보자 세이브 포함)과 실행 상태 파일은 배포하지 않는다."
 }

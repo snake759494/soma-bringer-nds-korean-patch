@@ -1,0 +1,82 @@
+{
+  "status": "translation_complete",
+  "version": "1.0.3",
+  "sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e",
+  "rom": "Soma Bringer (Korean).nds",
+  "emulator": "py-desmume / DeSmuME 0.9.12",
+  "background": true,
+  "native_window_created": false,
+  "input_method": "internal keypad/touch API",
+  "cold_boot": true,
+  "confirmed": [
+    "최종 ROM의 새 코어 부팅과 기존 저장 불러오기",
+    "메인 메뉴와 기록 선택창의 한국어 표시",
+    "시나리오 기록 목록·목적·줄거리의 표시와 창 내부 줄바꿈",
+    "필드 안내 NPC의 실제 대사창 2행 표시"
+  ],
+  "not_tested": [
+    "전체 플레이를 통한 모든 이벤트·메뉴 상태의 실제 재현",
+    "기능이 제한된 초반 저장으로 열 수 없는 장비·어빌리티 세부 메뉴의 실제 표시",
+    "모든 동적 이름·숫자 조합의 실제 표시",
+    "멀티플레이 통신",
+    "실기"
+  ],
+  "screenshots": [
+    {
+      "file": "work/runtime/windows_title.png",
+      "sha256": "8f73c0040242447ad5abca0a771b03ef35bccbdab401210703164ea68235d393"
+    },
+    {
+      "file": "work/runtime/windows_files.png",
+      "sha256": "c60c0ad1fea68f194c9f39d7000bdc3d97f041b887c4dd1b207a11acd4851618"
+    },
+    {
+      "file": "work/runtime/windows_field.png",
+      "sha256": "5bec8c5bcd9255e301b0884ef8b5d548b3f0ea1153a43fae8310c9c8cce1c27d"
+    },
+    {
+      "file": "work/runtime/windows_menu.png",
+      "sha256": "2894a39043b90d90f47ea4443f65e59ad70253a543e29081445ac9548d80d53c"
+    },
+    {
+      "file": "work/runtime/windows_records.png",
+      "sha256": "fda30b3caeb1e7b958c5f240a12bac045710e5adb5cdd306db79d7c7e29fe029"
+    },
+    {
+      "file": "work/runtime/windows_scenario.png",
+      "sha256": "b6a3846687b0854e3fc00e7d18cbf870905e40d2440a5c47ba5108a16cbb9e79"
+    },
+    {
+      "file": "work/runtime/windows_scenario_detail.png",
+      "sha256": "1d1c845cd47a13d6ccffe36495f7d94fef8bf43747a7b953c6efe8cde750c659"
+    },
+    {
+      "file": "work/runtime/windows_tutorial_dialogue.png",
+      "sha256": "13f69de0f4c9ada1d97d246f3f526035d17fb7b3b9f4a87f40606f90720f37c7"
+    }
+  ],
+  "processes_closed": true,
+  "save_files": [
+    {
+      "name": "SomaKR.sav",
+      "bytes": 65536,
+      "sha256": "c4b4cc1aff7324839bb839225059d69a40024a71e3539b4f471832f5c6a6a386"
+    }
+  ],
+  "previous_build_evidence": [
+    "work/runtime_validation_previous.json",
+    "work/runtime_validation_1_0_1.json",
+    "work/runtime_validation_1_0_2.json"
+  ],
+  "text_geometry_audit": "work/window_audit.json",
+  "text_geometry_summary": {
+    "checked_slots": 13428,
+    "profiles": 15,
+    "changed_unique": 632,
+    "changed_slots": 645,
+    "compact_unique": 277,
+    "unresolved_within_profiles": 0
+  },
+  "note": "전수 검사는 추출 문구의 창 유형별 보수적 폭·원본 행 수 기준이다. 모든 게임 상황에서 창의 실제 좌표를 측정하거나 전체 플레이로 모든 창을 재현했다는 뜻은 아니다.",
+  "public_note": "화면과 ROM 해시를 공개한다. 개인 배터리 저장과 실행 상태 파일은 배포하지 않는다."
+}

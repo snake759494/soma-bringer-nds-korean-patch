@@ -9,12 +9,12 @@
       "sha256": "db97954685e09b3814a5d048c4460779ecfee58a0389e62f59abc22f55cd171f"
     },
     "Soma Bringer (Korean).nds": {
-      "bytes": 128735688,
-      "sha256": "55e24f92b5c66fe10c20f820ba556bcce32031a182ca63e95acb42ac9b7ab66e"
+      "bytes": 128077416,
+      "sha256": "532ed2f7b2ea538f3c9e8cc0d61c65dfa0f86d2cb57f04a3473af2eef5df04b1"
     },
     "Soma Bringer (Korean).xdelta": {
-      "bytes": 1222463,
-      "sha256": "96f9d9510207b257f38f24d1bebb754850abadb3314caa12342e9e7ee28fa50e"
+      "bytes": 718413,
+      "sha256": "24cd5ff837e3207afad03d9c8e86df0a105671a6a3c1b8288c3feb297bdae01b"
     }
   }
 }

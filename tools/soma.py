@@ -16,7 +16,31 @@ def dad_decode(b):
  assert len(o)==size
  return bytes(o)
 def dad_encode(b):
- return b'DAD\x01'+struct.pack('<I',len(b))+b''.join(bytes([(1<<len(b[p:p+8]))-1])+b[p:p+8] for p in range(0,len(b),8))
+ """Greedy LZ compression in the game's DAD format (1=literal, 0=12-bit distance/4-bit length).
+ 1.0.3까지는 리터럴만 저장해 로드 버퍼가 커졌다. 원본과 같은 압축을 사용해 메모리 점유를 줄인다."""
+ b=bytes(b);out=bytearray(b'DAD\x01'+struct.pack('<I',len(b)));p=0;n=len(b);heads={}
+ def insert(i):
+  if i+3<=n:heads.setdefault(b[i:i+3],[]).append(i)
+ while p<n:
+  flagpos=len(out);out.append(0);flag=0
+  for k in range(8):
+   if p>=n:break
+   best=0;bestd=0
+   for j in reversed(heads.get(b[p:p+3],())):
+    d=p-j
+    if d>0xfff:break
+    l=3
+    while l<18 and p+l<n and b[j+l]==b[p+l]:l+=1
+    if l>best:best,bestd=l,d
+    if l==18:break
+   if best>=3:
+    out+=bytes([bestd&0xff,(bestd>>4)&0xf0|(best-3)])
+    for i in range(p,p+best):insert(i)
+    p+=best
+   else:
+    flag|=1<<k;out.append(b[p]);insert(p);p+=1
+  out[flagpos]=flag
+ return bytes(out)
 def load():
  source=ROOT/'Soma Bringer (Japan).nds'
  assert hashlib.sha256(source.read_bytes()).hexdigest()==SOURCE_SHA256,'원본 ROM 해시 불일치'

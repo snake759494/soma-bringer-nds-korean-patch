@@ -76,7 +76,7 @@ check('전체 948개 스크립트 명령·대사 포인터·숫자 필드',True)
 dialogue=json.loads((ROOT/'work/dialogue.json').read_text(encoding='utf8'));skipped=set()
 def font_entries(data):
  n=struct.unpack_from('<H',data,8)[0];off=struct.unpack_from('<I',data,16)[0];return {struct.unpack_from('<H',data,off+i*4)[0]:(data[24+18*i:42+18*i],data[off+4*i+2:off+4*i+4]) for i in range(n)}
-old=font_entries(dad_decode(s.files[517]));new=font_entries(dad_decode(ss.files[517]));check('원본 글리프·메트릭 전부 보존',all(new[c]==v for c,v in old.items()));check('한글 코드 충돌 없음',len(set(mapping.values()))==len(mapping) and not set(mapping.values())&set(old));check('한글 글리프 누락 없음',all(code in new for code in mapping.values()))
+old=font_entries(dad_decode(s.files[517]));new=font_entries(dad_decode(ss.files[517]));check('원본 ASCII·가나·기호 글리프·메트릭 보존',all(new[c]==v for c,v in old.items() if c<0x889f));check('미사용 한자 글리프 제거(이슈 #1 메모리)',all(c not in new for c in old if c>=0x889f) and len(dad_decode(ss.files[517]))<=len(dad_decode(s.files[517]))+12288);check('폰트·DB 원본 수준 LZ 압축',len(ss.files[517])<len(dad_decode(ss.files[517])) and len(ss.files[8])<len(dad_decode(ss.files[8])));check('한글 코드 충돌 없음',len(set(mapping.values()))==len(mapping) and not set(mapping.values())&set(old));check('한글 글리프 누락 없음',all(code in new for code in mapping.values()))
 def jptext(t):return any('ぁ'<=c<='ヿ' or '一'<=c<='鿿' for c in t)
 for filename,label in [('dialogue.json','전체 대사'),('database_strings.json','데이터베이스'),('dat_strings.json','메뉴·용어집·상세 도움말')]:
  records=json.loads((ROOT/'work'/filename).read_text(encoding='utf8'));check(label+' 일본어 포함 슬롯 미번역 0',all(x['ja'] in tr for x in records if jptext(x['ja'])))

@@ -52,6 +52,12 @@ def font_build(original,translations):
  chars=sorted(set(''.join(translations.values())));chars=[c for c in chars if '\uac00'<=c<='\ud7a3']
  oldcodes={struct.unpack_from('<H',oldtable,i*4)[0] for i in range(n)}
  codes=[a*256+z for a in list(range(0x88,0xa0))+list(range(0xe0,0xeb)) for z in list(range(0x40,0x7f))+list(range(0x80,0xfd)) if a*256+z not in oldcodes]
+ # 1.0.4: 번역 후 표시되지 않는 일본어 한자(SJIS 0x889F 이상) 글리프를 제거한다.
+ # 폰트는 RAM에 상주하므로 한글 추가로 원본보다 38KB 커지면서 서 아델 사막 3처럼
+ # 메모리를 많이 쓰는 맵 로딩이 멈췄다(GitHub 이슈 #1). 가나·기호·ASCII는 유지하고,
+ # 한글 코드 배정은 원본 코드표 기준 그대로 두어 본문 인코딩이 바뀌지 않게 한다.
+ keep=[i for i in range(n) if struct.unpack_from('<H',oldtable,i*4)[0]<0x889f]
+ oldbitmap=b''.join(oldbitmap[i*18:(i+1)*18] for i in keep);oldtable=b''.join(oldtable[i*4:(i+1)*4] for i in keep);n=len(keep)
  assert len(chars)<=len(codes)
  fixed=ROOT/'translation/encoding.json'
  mapping={c:int(v,16) for c,v in json.loads(fixed.read_text(encoding='utf-8-sig')).items()} if fixed.exists() else {}
